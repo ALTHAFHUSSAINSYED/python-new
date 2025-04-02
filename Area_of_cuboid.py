@@ -1,0 +1,6 @@
+# To Find the area of cuboid formula is 2 * ( length * height + length * breadth + breath * height )
+length = int(input("Enter the length = "))
+breadth = int(input("Enter the breadth = "))
+height = int(input("Enter the height = "))
+Area_of_cuboid = 2 * (length * height + length * breadth + breadth * height)
+print("Area of cuboid is = ",Area_of_cuboid)
