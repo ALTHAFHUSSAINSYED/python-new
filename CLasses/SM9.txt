@@ -1,0 +1,257 @@
+SM9 
+USERNAME :- ahussainsyed
+
+1ST level :- j7omk<yNzgsg%evR  
+             
+althaf.hussainsyed@dxc.com
+9912640155Aa@!            
+             
+one log in:- p|pi9uiybQcwt%ac
+
+user name :- dxalthaf
+
+password :- tD;qGfQAbgm,VvG3
+                    
+root password :- Cl7WFm.KtrOBy54X
+
+       
+EMP ID :- 11756731            
+
+DID USER NAME : ahussainsyed@did
+
+DID PASSWORD  : x8]W<S\y?M"PCh!
+
+adp user id : 11756731@DXT1  
+            
+
+
+******swithces****** 
+
+portshow <no>
+porterrshow <no>
+sfp show <no>
+mapsdb --show
+switchshow -portname | grep -i portname value (DE_ES4_BB28_U32_P1_S5P6)
+sfpshow <no> -f
+switchshow  |grep -i index no
+switchshow |grep E
+switchshow |grep LS - DWDM PORT ISSUE
+portperfshow
+switchshow -slot
+portimpair --clear
+mapssam --show flash
+portenable<portno>
+fabricshow
+mapssam --show cpu
+mapssam --show flash
+mapssam --show memory
+psshow
+showport --ddm sfp
+switchshow |grep LS
+
+
+H4C20R468
+
+GROUP :-
+W-INCFLS-VPC-STORAGE
+gidcind_vpc_storage@dxc.com
+
+SAM ACCESS REQUIRED FOR FIELD ENGINEER TO PERFORM ACTIVITY.
+
+3PAR INCIDENTS
+
+logged in to 3 par storage and checked the reported port incident alert ,
+we found incident alert has already been auto resolved by   system
+No action required  hence closing the ticket .
+
+*****Reasons*****
+
+This is an information alert, hence closing the incident.
+
+it is a free port.not action required and considering it as  information alert, hence closing the incident.
+
+port is online and healthy & no errors found. RX and TX values are in range.
+hence considering it as information alert and closing the incident.
+
+1ST level :- plp8k;kiFgbxrf%g 
+
+
+port is faulty and  offline & sfp values are in infinity range and there are no errors reported. 
+hence raising the case with HPE.
+
+port is online and healthy, port errors not increased while monitoring.
+errors seem to be Historical. Rx, Tx values are in Range. Hence, closing the Ticket.
+
+checking for the updates.
+
+
+duplicate  event of incident 
+Working on Master Incident 
+
+Flash usage is in limit port is persistently disabled no issues found hence closing the incident.
+
+
+port is online and healthy but some errors found and RX and TX values are in range. hence monitoring the port. 
+
+
+port is online and healthy.no sfp installed.but some errors found.hence monitoring the port.
+
+No devices connected to this port so, there is no signal detected on the port. it is a free port. 
+hence considering this incident as a information alert and closing the incident
+
+Monitored for sometime, port errors not increased. errors seem to be Historical. 
+Port is Healthy & online. Rx, Tx values are in Range. Hence, closing the Ticket.
+
+Monitored for sometime, port errors not increased. errors seem to be Historical. 
+Port is Healthy & online. no sfp installed. Hence, closing the Ticket.
+
+port is online and healthy. no sfp installed.port errors not increased.
+errors seem to be historical. Hence,closing the Ticket.
+
+
+port is online and healthy.it is a free port no sfp installed.port errors not increased.
+errors seem to be historical. Hence,closing the Ticket.
+
+RITM5041297
+
+1ST level :- plp8k;kiFgbxrf%g
+
+Port is Healthy & online. Rx, Tx values are in Range. port errors not increased. 
+errors seem to be Historical. Hence, closing the Ticket.
+
+port is online and healthy.no sfp installed.port errors not increased.
+errors seem to be historical. Hence,closing the Ticket.
+
+Port is in ready and ok state & sfp values,Temperature,Voltage values are also within the range.
+Hence considering it as information alert and closing the incident.
+
+need to clear the flash usage.
+
+qualys scan system trying to telnet to the switch and
+since telnet is blocked we are receving this ticket
+
+No light - means it is a free port.
+
+
+
+******3PAR commands********
+====>>>3par alerts command:
+showalert
+showalert -f
+showalert -n3par ports:
+shownode
+showeeprom 
+showvv
+shownode -uptime
+showhost --> to check the paths
+====>>>3Par port commands
+
+showport portno (check status)
+showport -d -sfp portno 
+showport -state portno
+showport -ddm -sfp portnocage degraded:
+showport -par
+shownode -mcu
+
+
+====>>>1.showcage (showcage) 
+2.showcage cage8
+3.showcage -d cage8
+4.showcage -sfppd degraded:
+showpd -i ID
+showpd -degraded -failed -c
+
+====>>>ALL checks of 3PAR Command
+1.checkhealth -svc -detail
+2.shownode -ps ->> power supply check
+
+servicemag status -d
+showpd -c
+showpd -i
+showpd -failed -degraded
+showpd -s
+showversion
+showsys -d
+
+====>>>servicemag status
+showpd -failed -degraded
+showpd -p -cg 0 -mg 7 (0:7:0)
+showpd -failed -degraded -iFlash&CPU&Memory :
+
+
+Primera commands :
+showrcopy - to check the remote copy links.
+showstats - to check the entire system status.
+
+pre and post health check commands for node replacments 
+
+shownode
+showhost -pathsum
+showalert
+shownode -uptime
+
+DDM Parameters and Normal Ranges:
+Temperature (°C):
+
+Normal Range: 0 to 80 °C
+Warning Threshold: Below 0 °C or above 80 °C
+Alarm Threshold: Below -5 °C or above 85 °C
+Voltage (mV):
+
+Normal Range: 3130 to 3460 mV
+Warning Threshold: Below 3000 mV or above 3600 mV
+TX Bias (mA):
+
+Normal Range: 2 to 10 mA
+Warning Threshold: Outside of 2 to 10 mA
+TX Power (µW):
+
+Normal Range: 317 to 790 µW
+Warning Threshold: Below 126 µW or above 2000 µW
+RX Power (µW):
+
+Normal Range: 31 to 790 µW
+Warning Threshold: Below 31 µW or above 2000 µW
+
+
+primera's
+
+acrprim1.acr.mcloud.entsvcs.com
+
+frgprim24.frg.mcloud.entsvcs.com
+
+frgprim25.frg.mcloud.entsvcs.com
+
+idaprim24.ida.mcloud.entsvcs.com
+
+idaprim25.ida.mcloud.entsvcs.com
+
+degprim1.deg.mcloud.entsvcs.com
+
+edcprim1.edc.mcloud.entsvcs.com
+
+wynprim1.wyn.mcloud.entsvcs.com
+
+Hi Team
+SAM access has been raised today "date",will keep you posted on approval.
+
+Hi Team,
+SAM Access is Approved for , please find the attached SAM Approval mail.
+
+
+
+
+
+Please follow the below process to know your total learning hours.
+ 
+1. Login to DXC Learning (https://dxclearning.edcast.com/ )
+2. Click on Learning History
+3. It will redirect to DXC learning Admin (SABA)
+4. Navigate to “Me” Tab
+5. Click on "Analytics."
+6. Search for “Transcript” and click
+7. Select the date range.
+8. Now click on "Run."
+9. Download the report
+dxclearning
+Welcome

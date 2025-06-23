@@ -1,4 +1,15 @@
-#Printing Pattern to form traingle
+#Printing Pattern to form triangle
+
+num = 5
+for i in range(1,num+1):
+    spaces = " " * (num - i)
+    if i == 3 or i == 4 :
+        print("* " + " " * (2*(i - 2)) + "*")
+    else :
+        print( i * "* ")
+
+
+
 
 n = int(input("Enter the Number = "))
 print("* ")
