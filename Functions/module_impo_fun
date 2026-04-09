@@ -1,0 +1,13 @@
+import all_fun  # we have to mention module name "all_fun for every function"
+from all_fun import * # import all functions no need to mention module name before calling functions
+print(dir(all_fun)) #to list all the functions of that module and it's modules 
+'''
+all_fun.order_food("dosa","idli","vada","baji")
+all_fun.corona("T-kinter vaccine",78)
+all_fun.time_spent(10,10,10,watch="Movie",Study="DevOps",Play="Pubg")
+'''
+order_food("dosa","idli","vada","baji")
+corona("T-kinter vaccine",78)
+time_spent(10,10,10,watch="Movie",Study="DevOps",Play="Pubg")
+
+

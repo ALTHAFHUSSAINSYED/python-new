@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="66152673-2629-4928-9ee0-c23534be6d1e" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/Python.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/Python.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Admin_Access_Condition.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Area_of_cirlcw.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Area_of_cuboid.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Area_of_traingle.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/5_line_anglewithdigits.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/ALTHAF HUSSAIN SYED - Resume (1).pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/ASCI_Codes.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Accessing_Elements_using_index_in_List.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Age_Group.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/All exception handling Program.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Average of the N Numbers.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/BankAccount Class.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Car Class.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Check Prime Number function.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Common_Elements_sorting_Python.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Concate_two_lists.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Convert Strings to Uppercase by map().py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Count Vowels in a String function.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Create a class BankAccount.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Create a class Book.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Create a class Car.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Create a class Employee.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Create a new folder called TestFolder using os module.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Creating_List.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Cross_Pattern.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Cross_Pattern_2.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Custom Sorting List Function().py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/DECREMENT_SHAPE_ANGLE.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/DECREMENT_SHAPE_ANGLE_WITH_DIGITS.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Data_types_in_python.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Dictionaries.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/EMS WITH TKINTER.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/EMS.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/EMS_TKINTER_APPLICATION.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Encapsulation and acccess modifiers.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Even or Odd Checker function.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Exception_handling.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Factorial of a Number function.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Fibonacci Series (N terms).py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Fibonacci sequence upto specified nth term.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/File handling in Python.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Filtering Even Numbers with filter function.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Find Numbers Divisible by 3 using filter().py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Find Strings Containing 'a' using filter().py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Find min and Max values of List.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Finding_difference_absolute_value.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/First n numbers of Fibonnaci sequence.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/For_loop_string_repeatition.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/GCD of Two Numbers Function().py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Garbage collector program.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Generators and decorators.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Grade_Classification.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Half_String.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Hierarchical Inheritance.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Hybrid Inheritance.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Image showing program.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Indexing and indexslicing support data types.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Inheritence.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Is_palindrom_function().py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Largets element in List.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/List.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/List_Iteration.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Local and Global Variables.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Loop breaking statements.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/METHOD.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Max3.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Multilevel Inheritance.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Multiple Inheritance.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Multiply Numbers by 10 using lambda() and map().py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Naming_Variables.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/OOPS PYTHON.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Oops Methods types.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Password Strength Checker Function().py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Person Class.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Print Length Times.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Print N Integers.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Print prime Number from range 1 -100 function.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Print the Characters.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Program to copy content  of sample.txt file and paste to new file.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Pyramid_shape_Pattern.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Pyramid_shape_Pattern_with_digits.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Python Functions 2.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Python_Functions.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/PythonstandardLibraries.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Q1.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Random number.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Rectangle Class.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Remove Negative Numbers using filter() from List.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Replace_spaces_with_underscore_in_string.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Required_Number.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Resume.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Reverse a String_function().py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Reverse_List_using_Loop.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Reverse_String_without_built-in_fucntion.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Right Angled Triangle - 3.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/SM9.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Single Inheritance.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Sort List of Strings Alphabetically by sorted().py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Sort List of Tuples by Second Element by sorted().py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Sort Strings by Length by sorted function.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Split(),Join().py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/String Vs List.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/String_Method.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Student Class.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Sum of Digits.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Sum_of_digits()_function.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Temperature_condtion.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Tkinter.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/Tuples.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/between_spaces_inner_loop.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/built-in functions cheat sheet of inheritence.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/check list sorted or not function.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/check_elements_exists_in_list.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/check_prime_or_not.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/check_string_is_palindrome_or_not.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/condtional_statemnets.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/constructor.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/contact book using dictionary.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/convert string_chars_to_list.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/copy.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/copy2.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/count_divisible_nums_by_6and8.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/count_vowels_in_string.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/create a class Student.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/create reanem delete folder using os module.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/cube_stars_shape.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/deep copy &amp; shallow copy modules.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/definitions.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/discount_conditions.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/error_Program.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/even_numbers_sum.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/fin_max_and_min_elemnets_in_list.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/function to find the factorial of a number.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/function_to_add_Sum of Two Numbers.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/guessing game using module randomrandint.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/import module testing.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/inverted_Pyramid.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/iterable and iterator.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/length_of_List_without_len().py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/loops.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/map function to find square of list numbers.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/max.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/max2.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/maximum among 3 numbers function.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/merge two sorted lists and sort it.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/nums_divisible_by_2_and_3.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/os module.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/pattern2.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/pattern_right_angled_traingle.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/pic.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/program to append data to sample.txt file.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/program to count words of sample.txt file.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/program to import content and read sample.txt.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/remove duplicates from a list.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/sample.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/sets.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/shallow and deep copy of nested list.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/square and factioral and sine of user_input using module math.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/sub_string_Pattern.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/switch_case.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/two_operators.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/when to use while and for loop with daily-life examples.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/x.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLasses/ Employee Management System (EMS).py" beforePathEscaped="$PROJECT_DIR$/CLasses/💼 Employee Management System (EMS).py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Condtion1.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Credit card number hidden.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Data cleaning project.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Discount_Nested.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Displacement.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Escape sequences.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Find out anagrams.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Functions.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/KM_TO_MILES.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Leap_year.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lists/Listadvancements.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Male_Female_condition.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Marks_in_range_conditon.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Multiplication.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Nested_elif.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Palindrome.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Polymorphism.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project Palindrome.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Python Regular expressions.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Quadratic_equation.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ReserveNo.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Reverse_number.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Rsetarunt Menu.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Trapezium.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/URL Parsing.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Vote_eligibility_conditon.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Vowel_constant_letters_condition.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Weekdays.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/While_multiplication.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/c style printing.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/counting_numbers.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/counting_sum.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/demo.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/even_odd_condition.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/password resetting.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/signature of print method &amp; formatted printing.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sum of products.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sum_of_given_numbers_as_input.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sum_of_positive_and_negitive_numbers.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/three_subjects_marks _eligibility_condition.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/w_two_numbers.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/work_eligibility_condition.py" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
+  <component name="ProjectId" id="2zB74Emj26WE5kHr0KnVLujunSO" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Python.Calculate salary.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Listadvancements.executor&quot;: &quot;Run&quot;,
+    &quot;Python.function.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;
+  }
+}</component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-53e2683a6804-9cdd278e9d02-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-251.26094.141" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="66152673-2629-4928-9ee0-c23534be6d1e" name="Changes" comment="" />
+      <created>1751192419008</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1751192419008</updated>
+    </task>
+    <servers />
+  </component>
+</project>
